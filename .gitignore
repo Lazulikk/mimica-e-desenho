@@ -1,0 +1,17 @@
+node_modules/
+dados/chave.txt
+dados/partida.json
+cartas-anime.zip
+
+.env*
+.dev.vars*
+.wrangler/
+.dados/
+dados/teste/
+dados/partida.json*
+*.log
+*.zip
+*.mp4
+*.pem
+*.key
+reacoes*/

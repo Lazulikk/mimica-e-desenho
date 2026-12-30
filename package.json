@@ -1,0 +1,27 @@
+{
+  "name": "cartas-anime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "jogar": "node servidor.mjs --link",
+    "local": "node servidor.mjs",
+    "start": "node servidor.mjs --rede",
+    "listas": "node listas.mjs",
+    "personagens": "node personagens.mjs",
+    "robos": "node testes/robos.mjs",
+    "teste": "node --test testes/partida.test.mjs testes/automatico.test.mjs testes/sala.test.mjs",
+    "teste:sala": "node --test testes/sala.test.mjs",
+    "pacote": "node pacote.mjs"
+  },
+  "dependencies": {
+    "htm": "^3.1.1",
+    "ws": "^8.23.4"
+  },
+  "optionalDependencies": {
+    "cloudflared": "^0.9.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

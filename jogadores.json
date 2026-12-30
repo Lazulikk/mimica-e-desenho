@@ -1,0 +1,66 @@
+{
+  "anfitriao": {
+    "id": "minps",
+    "nome": "Minpskk",
+    "personagem": "Uruha Rushia",
+    "obra": "hololive",
+    "cor": "#19c5b0",
+    "lista": null
+  },
+  "jogadores": [
+    {
+      "id": "shin",
+      "nome": "Shin",
+      "personagem": "Kurisu Makise",
+      "obra": "Steins;Gate",
+      "cor": "#c8553d",
+      "lista": null
+    },
+    {
+      "id": "zero",
+      "nome": "ZeroBitz",
+      "personagem": "Nino Nakano",
+      "obra": "The Quintessential Quintuplets",
+      "cor": "#f0568c",
+      "lista": null
+    },
+    {
+      "id": "bolo",
+      "nome": "Bolo_Onuki",
+      "personagem": "Nozomi Tenma",
+      "obra": "Strike It Rich",
+      "cor": "#6a5acd",
+      "lista": null
+    },
+    {
+      "id": "ryusukr",
+      "nome": "Ryusukr",
+      "personagem": "Mikasa Ackerman",
+      "obra": "Attack on Titan",
+      "cor": "#3f7d4e",
+      "lista": null
+    },
+    {
+      "id": "adailton",
+      "nome": "Adailton",
+      "personagem": "Rias Gremory",
+      "obra": "High School DxD",
+      "cor": "#d4183d",
+      "lista": null
+    },
+    {
+      "id": "g4ston",
+      "nome": "G4StoN",
+      "personagem": "Vivlos",
+      "obra": "Uma Musume: Pretty Derby",
+      "cor": "#f2a516",
+      "lista": null
+    }
+  ],
+  "quarteto": [
+    "bolo",
+    "ryusukr",
+    "g4ston"
+  ],
+  "cortes": []
+}
