@@ -21,6 +21,14 @@ No Windows, o modo com link temporário usa `npm ci` com as dependências opcion
 
 Esta edição inclui os retratos e as 14 cartas de reação. As listas de obras e as notas de cada participante foram substituídas por uma seleção de demonstração com pesos iguais. O [manual](LEIA-ME.md) explica como usar listas próprias, ajustar a partida e controlar o painel.
 
+## Materiais do jogo
+
+- [Vídeo das reações e da partida](video-reacoes.mp4)
+- [Reações originais](reacoes/), [versões reduzidas](reacoes-40/) e [pacote com as 14 imagens](cartas-reacoes-14.zip)
+- [Coletânea interativa](coletanea.html) e [catálogo de 154 animes](animes.json)
+
+Abra `coletanea.html` no navegador para filtrar os títulos e copiar os cortes. Os cinco perfis da coletânea têm históricos fictícios. As escolhas ficam no navegador e não alteram o baralho do jogo.
+
 ## Testar
 
 Rode `npm run teste` para conferir as regras, o modo automático, os convites e a recuperação da sala no servidor local. Deixe `TESTE_URL` sem valor para manter os testes isolados. Os testes remotos criam salas novas.
